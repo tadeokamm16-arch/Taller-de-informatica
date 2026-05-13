@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #111;
+}
+
+/* HEADER */
+header{
+    text-align: center;
+    padding: 25px;
+    background: #111827;
+    color: white;
+}
+
+/* BOTÓN VOLVER */
+.volver{
+    display: inline-block;
+    margin: 15px;
+    padding: 10px 15px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* CONTENEDOR */
+main{
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+/* CARD UNIFORME (CLAVE) */
+.card{
+    background: white;
+    border: 2px solid black;
+    border-radius: 12px;
+
+    padding: 20px;
+    margin: 15px auto;
+
+    max-width: 700px;   /* 👈 evita cuadros gigantes */
+}
+
+/* IMAGENES */
+.logo{
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+/* TEXTOS CONTROLADOS */
+p{
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+/* TÍTULOS */
+h2{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* LISTAS */
+ul{
+    padding-left: 20px;
+}
+
+/* TABLAS */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+th, td{
+    border: 2px solid black;
+    padding: 10px;
+}
+
+th{
+    background: #dcdcdc;
+}
+.btn-arriba{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    width: 45px;
+    height: 45px;
+
+    background: #2563eb;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+    font-size: 20px;
+
+    border-radius: 50%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+}
+
+.btn-arriba:hover{
+    background: #1d4ed8;
+    transform: translateY(-3px);
+}
+body{
+    font-family: Arial, sans-serif;
+    color: black;
+    min-height: 100vh;
+
+    /* 🎨 Fondo azul marino con degradado */
+    background: linear-gradient(-45deg, #0b1a3a, #0f172a, #1e3a8a, #0b1a3a);
+    background-size: 400% 400%;
+
+    animation: fondoAnimado 12s ease infinite;
+}
+
+/* 🔁 Animación del fondo */
+@keyframes fondoAnimado{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+/* RESPONSIVE */
+@media (max-width: 600px){
+    .card{
+        max-width: 95%;
+    }
+
+    .logo{
+        width: 70px;
+    }
+}

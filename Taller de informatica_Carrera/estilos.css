@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    min-height: 100vh;
+
+    background: linear-gradient(-45deg,
+    #0b1a3a,
+    #0f172a,
+    #1e3a8a,
+    #0b1a3a);
+
+    background-size: 400% 400%;
+
+    animation: fondoAnimado 12s ease infinite;
+}
+
+/* ANIMACIÓN */
+@keyframes fondoAnimado{
+
+    0%{
+        background-position: 0% 50%;
+    }
+
+    50%{
+        background-position: 100% 50%;
+    }
+
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+/* HEADER */
+header{
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1{
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+header p{
+    color: #cbd5e1;
+}
+
+/* MAIN */
+main{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding-bottom: 50px;
+}
+
+/* SECCIONES */
+.contenedor{
+
+    background: rgba(255,255,255,0.10);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    backdrop-filter: blur(12px);
+
+    -webkit-backdrop-filter: blur(12px);
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    margin-bottom: 30px;
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.35);
+}
+
+/* TITULOS */
+.contenedor h2{
+    text-align: center;
+    margin-bottom: 25px;
+    color: #93c5fd;
+}
+
+/* BOTONES */
+.botones{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.botones a{
+
+    text-decoration: none;
+
+    color: white;
+
+    background: rgba(37,99,235,0.8);
+
+    padding: 12px 20px;
+
+    border-radius: 12px;
+
+    transition: 0.3s;
+
+    font-weight: 500;
+}
+
+/* HOVER */
+.botones a:hover{
+
+    transform: translateY(-5px);
+
+    background: #2563eb;
+
+    box-shadow: 0 5px 15px rgba(37,99,235,0.5);
+}
+
+/* FOOTER */
+footer{
+    text-align: center;
+    padding: 20px;
+    color: #cbd5e1;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px){
+
+    header h1{
+        font-size: 2rem;
+    }
+
+    .botones{
+        flex-direction: column;
+    }
+
+    .botones a{
+        text-align: center;
+    }
+}
